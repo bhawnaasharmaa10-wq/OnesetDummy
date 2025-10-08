@@ -6,3 +6,8 @@ android/app/build/
 ios/build/
 *.apk
 *.aab
+node_modules/
+android/app/build/
+ios/build/
+*.apk
+*.aab
